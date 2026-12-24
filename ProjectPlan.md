@@ -138,11 +138,18 @@ Kept light because the DP-700 deadline falls on this weekend. No new dataset.
 
 - **Skill:** package the job as a Declarative Automation Bundle. Deploy from your own computer: one [community report](https://community.databricks.com/t5/administration-architecture/asset-bundle-on-free-edition/m-p/127259) says this worked on Free Edition while deploying from the workspace failed. Skip this if exam revision needs the time.
 - **Build:** one full pipeline run, the final README and a 150-word LinkedIn post.
-- **Done when:** the README answers the business question with real numbers, its limits and a dashboard screenshot.
+- **Interview check:** open `main` as an interviewer would. It should hold only the README and finished project folders, with no task lists, plans, empty folders or unfinished notebooks. Every number in the README should match the last pipeline run. Practise a 5-minute walkthrough in this order: question, architecture, one hard problem, result, limits.
+- **Done when:** the README answers the business question with real numbers, its limits and a dashboard screenshot, and `main` passes the interview check.
+
+## Branches
+
+- `main` is what an interviewer sees: `README.md` and finished project folders only.
+- `planning` holds this plan, task lists and working notes. Do not merge it into `main`.
+- Build each weekend's part on its own branch, such as `weekend1`, and merge it into `main` when its "Done when" line is met.
 
 ## Repository layout
 
-Folders and files are numbered or named without spaces, hyphens or underscores: `01Bronze`, `02Silver`, `03Gold`, `04Jobs`, `05Dashboard`, `06Fabric`, `ProjectPlan.md`, `README.md`.
+Folders and files are numbered or named without spaces, hyphens or underscores: `01Bronze`, `02Silver`, `03Gold`, `04Jobs`, `05Dashboard`, `06Fabric`, `README.md`. `ProjectPlan.md` lives only on `planning`.
 
 ## Before Saturday
 
